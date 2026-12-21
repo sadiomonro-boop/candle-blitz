@@ -95,7 +95,7 @@ cd app && npm install && npm run build   # -> dist/
 cd app && node ../scripts/e2e.mjs
 
 # Record the real demo video (headless Chromium + ffmpeg)
-cd app && node ../scripts/record-demo.mjs
+node scripts/record-demo.mjs
 ```
 
 ## Project layout
