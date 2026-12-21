@@ -41,7 +41,7 @@ https://sadiomonro-boop.github.io/candle-blitz/
 
 **Demo video (real app recording, 65s — instant play, then on-chain ER trades + commit proof on screen)**
 ```
-https://github.com/sadiomonro-boop/candle-blitz/blob/main/proofs/demo-video/candle-blitz-demo.mp4
+https://github.com/sadiomonro-boop/candle-blitz/blob/main/proofs/demo-video/candle-blitz-demo-v2.mp4
 ```
 
 **Program (Solana devnet)**
@@ -65,7 +65,7 @@ MagicBlock Ephemeral Rollups (zero-fee ticks + trades, delegate -> play -> commi
 
 1. **Register on Luma** (needs your personal data): open https://luma.com/9psgd8hp on your phone, tap Register/Join, fill in your name/email as asked. Use the public name **sadiocrypto** where a display name is asked.
 2. **Submit the project**: open https://build.magicblock.app/?stage=blitz#submit before **22 Dec 2026 17:00 WIB**. If it asks to connect a wallet, connect your own wallet on your phone and approve — this is only for the submission form; the game itself needs no wallet and no real funds.
-3. Paste the fields above (title, description, repo, demo, video). If a field asks for a video upload instead of a link, upload `proofs/demo-video/candle-blitz-demo.mp4` from the repo.
+3. Paste the fields above (title, description, repo, demo, video). If a field asks for a video upload instead of a link, upload `proofs/demo-video/candle-blitz-demo-v2.mp4` from the repo.
 4. Screenshot the submission confirmation and send it to Kira for the record.
 
 ## Honest scope notes (already stated in the README)

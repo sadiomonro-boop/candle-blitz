@@ -4,7 +4,7 @@
 
 ![Candle Blitz demo](proofs/screenshot.png)
 
-▶️ **Demo video (real app, real devnet transactions):** [proofs/demo-video/candle-blitz-demo.mp4](proofs/demo-video/candle-blitz-demo.mp4)
+▶️ **Demo video (real app, real devnet transactions):** [proofs/demo-video/candle-blitz-demo-v2.mp4](proofs/demo-video/candle-blitz-demo-v2.mp4)
 🎮 **Play it now:** https://sadiomonro-boop.github.io/candle-blitz/ — instant mode needs **no wallet** and starts in under 10 seconds.
 ⛓️ **Program (devnet):** `BCQuAx4wJSd9bzrNYe1rcNuWkAAQis3TDk45RN4NfAtv`
 
