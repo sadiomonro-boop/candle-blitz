@@ -1,0 +1,213 @@
+{
+  "programId": "BCQuAx4wJSd9bzrNYe1rcNuWkAAQis3TDk45RN4NfAtv",
+  "steps": {
+    "fund-player": {
+      "signature": "61D6hb5dng9x9omFBaAcrciHbLQBuU1vyjbqJQ42R2coDVewc2tcRoj3W9f4jkxjvN6juutjqkYpMoriL74ez8ur",
+      "layer": "base",
+      "url": "https://explorer.solana.com/tx/61D6hb5dng9x9omFBaAcrciHbLQBuU1vyjbqJQ42R2coDVewc2tcRoj3W9f4jkxjvN6juutjqkYpMoriL74ez8ur?cluster=devnet"
+    },
+    "initialize": {
+      "signature": "28yReQfx2n1cRrbiyNnmJUUPtijk6AadxXWoXTTdRkQbQMbKDWMQfGpwrN1a3esBHjM897n2k7Sz5ZN2pgRagtir",
+      "layer": "base",
+      "url": "https://explorer.solana.com/tx/28yReQfx2n1cRrbiyNnmJUUPtijk6AadxXWoXTTdRkQbQMbKDWMQfGpwrN1a3esBHjM897n2k7Sz5ZN2pgRagtir?cluster=devnet"
+    },
+    "delegate": {
+      "signature": "5GA6cf5HZT8ydMMWaGm14By2Z3J2aiVb8Xt4G5zoxB1X5oLrNSKF5z7f9pWfHz3XYpcoNgWQa2vqcv9vb5Go3Wwd",
+      "layer": "base",
+      "url": "https://explorer.solana.com/tx/5GA6cf5HZT8ydMMWaGm14By2Z3J2aiVb8Xt4G5zoxB1X5oLrNSKF5z7f9pWfHz3XYpcoNgWQa2vqcv9vb5Go3Wwd?cluster=devnet"
+    },
+    "start-round": {
+      "signature": "3mk9s2LMS1koGSqw8Pdez6H4LaTAZVMV9owDjZ9KKtHiDF97vPmpwCvHhQYaupLHzVewTFYaEUnrhAhReQeoEfsG",
+      "layer": "er",
+      "url": "https://explorer.solana.com/tx/3mk9s2LMS1koGSqw8Pdez6H4LaTAZVMV9owDjZ9KKtHiDF97vPmpwCvHhQYaupLHzVewTFYaEUnrhAhReQeoEfsG?cluster=custom&customUrl=https%3A%2F%2Fdevnet-us.magicblock.app"
+    },
+    "open-long": {
+      "signature": "3JM4fNiG6Vz8K3S8ADBWTxJDZybcki1Tz1pVdjsbpp6B2ANoY7S8T4fbPWooobXPZhciUCWxLWZmdmWZJ1ePRWKX",
+      "layer": "er",
+      "url": "https://explorer.solana.com/tx/3JM4fNiG6Vz8K3S8ADBWTxJDZybcki1Tz1pVdjsbpp6B2ANoY7S8T4fbPWooobXPZhciUCWxLWZmdmWZJ1ePRWKX?cluster=custom&customUrl=https%3A%2F%2Fdevnet-us.magicblock.app"
+    },
+    "tick-long-1": {
+      "signature": "2AXhyxDVJtmdXwH1up2Uq6hqkZFCmsxtSjEAEywLrhQkEtohXQRUHYtFUrMYfb5mRFzAv9Kdb7m6MEAEErEwV9Uf",
+      "layer": "er",
+      "url": "https://explorer.solana.com/tx/2AXhyxDVJtmdXwH1up2Uq6hqkZFCmsxtSjEAEywLrhQkEtohXQRUHYtFUrMYfb5mRFzAv9Kdb7m6MEAEErEwV9Uf?cluster=custom&customUrl=https%3A%2F%2Fdevnet-us.magicblock.app"
+    },
+    "tick-long-2": {
+      "signature": "2sqtbHMaqiekrbk6etZkDZRkJv141HKekhKt3oZVBsg42eYZNkHWtQCH6tZg1Gc8tzVw5C7oJQSKm5aYhcLCwYT6",
+      "layer": "er",
+      "url": "https://explorer.solana.com/tx/2sqtbHMaqiekrbk6etZkDZRkJv141HKekhKt3oZVBsg42eYZNkHWtQCH6tZg1Gc8tzVw5C7oJQSKm5aYhcLCwYT6?cluster=custom&customUrl=https%3A%2F%2Fdevnet-us.magicblock.app"
+    },
+    "tick-long-3": {
+      "signature": "5RRv3A4EzhiX9xppYbBz16Dwb4pmURVMF3Audo33vFQrU5KCSznnJeVfsy6PY6SQSHTnzzxhe1h2oKG5wogfXKGm",
+      "layer": "er",
+      "url": "https://explorer.solana.com/tx/5RRv3A4EzhiX9xppYbBz16Dwb4pmURVMF3Audo33vFQrU5KCSznnJeVfsy6PY6SQSHTnzzxhe1h2oKG5wogfXKGm?cluster=custom&customUrl=https%3A%2F%2Fdevnet-us.magicblock.app"
+    },
+    "tick-long-4": {
+      "signature": "2kKicPeS2J8azRfcdNusKvRzh6mMxQA9gda7cYTGEawrdRbQh4e9QqmfGu8t1g9Y5SiXvNnFgaCp6aiQKvRLd7cs",
+      "layer": "er",
+      "url": "https://explorer.solana.com/tx/2kKicPeS2J8azRfcdNusKvRzh6mMxQA9gda7cYTGEawrdRbQh4e9QqmfGu8t1g9Y5SiXvNnFgaCp6aiQKvRLd7cs?cluster=custom&customUrl=https%3A%2F%2Fdevnet-us.magicblock.app"
+    },
+    "tick-long-5": {
+      "signature": "4tGfET6Wz2QxNBnNqLHKq7ZgVyyr63X1oZ96C5D666P8CJ8rj2LmKCM25cSMrwZ4uKMkwHqXbYJ37xpTXL81PocB",
+      "layer": "er",
+      "url": "https://explorer.solana.com/tx/4tGfET6Wz2QxNBnNqLHKq7ZgVyyr63X1oZ96C5D666P8CJ8rj2LmKCM25cSMrwZ4uKMkwHqXbYJ37xpTXL81PocB?cluster=custom&customUrl=https%3A%2F%2Fdevnet-us.magicblock.app"
+    },
+    "tick-long-6": {
+      "signature": "5DmZBqZYsNpRaSQaN8FZmMVTyhwMZZ768hiaxkoQ4isz3AQnKziiZvKNm2J2J2YBGR9nmmM5M1ETxeEdgzW16oJG",
+      "layer": "er",
+      "url": "https://explorer.solana.com/tx/5DmZBqZYsNpRaSQaN8FZmMVTyhwMZZ768hiaxkoQ4isz3AQnKziiZvKNm2J2J2YBGR9nmmM5M1ETxeEdgzW16oJG?cluster=custom&customUrl=https%3A%2F%2Fdevnet-us.magicblock.app"
+    },
+    "tick-long-7": {
+      "signature": "5ug8CSAXJy9JgFp9G2YU2a7gRC1qdFfXQfhiBnEsTKgzJUE4U5mXBjAKi1oMCqtCi4sQjzWN9vPo7abrucdw2J98",
+      "layer": "er",
+      "url": "https://explorer.solana.com/tx/5ug8CSAXJy9JgFp9G2YU2a7gRC1qdFfXQfhiBnEsTKgzJUE4U5mXBjAKi1oMCqtCi4sQjzWN9vPo7abrucdw2J98?cluster=custom&customUrl=https%3A%2F%2Fdevnet-us.magicblock.app"
+    },
+    "tick-long-8": {
+      "signature": "3Eiq7ATGqpcdcBit8Srbm92Dpe8FDka33GMF8ys4Dq32p4VQmi3PVL9QTTpu2bFrqpjJN2zj7ZN3opGo3n1n9MDx",
+      "layer": "er",
+      "url": "https://explorer.solana.com/tx/3Eiq7ATGqpcdcBit8Srbm92Dpe8FDka33GMF8ys4Dq32p4VQmi3PVL9QTTpu2bFrqpjJN2zj7ZN3opGo3n1n9MDx?cluster=custom&customUrl=https%3A%2F%2Fdevnet-us.magicblock.app"
+    },
+    "close-long": {
+      "signature": "22mRz1BoByA8kPMwkSVHszhFYrMKqGuHazQNcokPjAgYGTcYyRNfRsrL1Q5TfANsng4oe3iJGEeteCoXHNCnBY1e",
+      "layer": "er",
+      "url": "https://explorer.solana.com/tx/22mRz1BoByA8kPMwkSVHszhFYrMKqGuHazQNcokPjAgYGTcYyRNfRsrL1Q5TfANsng4oe3iJGEeteCoXHNCnBY1e?cluster=custom&customUrl=https%3A%2F%2Fdevnet-us.magicblock.app"
+    },
+    "open-short": {
+      "signature": "66b8QLzKbrZAUD3h9kw1M682s8MJ7qRVcy6Kk7bHhR5pg6wf5j5N5DYAhjaUP3MRkPsFb3viyiKQZN2gvgj6WJUt",
+      "layer": "er",
+      "url": "https://explorer.solana.com/tx/66b8QLzKbrZAUD3h9kw1M682s8MJ7qRVcy6Kk7bHhR5pg6wf5j5N5DYAhjaUP3MRkPsFb3viyiKQZN2gvgj6WJUt?cluster=custom&customUrl=https%3A%2F%2Fdevnet-us.magicblock.app"
+    },
+    "tick-short-1": {
+      "signature": "5kCYY4RsS5CZstHp6VrRRGSRVk3yaJVuGF9UJz6YKuWp1rMeVtdqfpx1dRy8tKF5UqUJs8qiu5kdSH14dCTXWTE8",
+      "layer": "er",
+      "url": "https://explorer.solana.com/tx/5kCYY4RsS5CZstHp6VrRRGSRVk3yaJVuGF9UJz6YKuWp1rMeVtdqfpx1dRy8tKF5UqUJs8qiu5kdSH14dCTXWTE8?cluster=custom&customUrl=https%3A%2F%2Fdevnet-us.magicblock.app"
+    },
+    "tick-short-2": {
+      "signature": "4qk9T3cLdv7VhqJwj1EERHPftkELpUsVwmtUiDXvMLpGxWoiu5Jp4n6iykfoX16qimiz9YgMwF8KJZaA9rtA3GJS",
+      "layer": "er",
+      "url": "https://explorer.solana.com/tx/4qk9T3cLdv7VhqJwj1EERHPftkELpUsVwmtUiDXvMLpGxWoiu5Jp4n6iykfoX16qimiz9YgMwF8KJZaA9rtA3GJS?cluster=custom&customUrl=https%3A%2F%2Fdevnet-us.magicblock.app"
+    },
+    "tick-short-3": {
+      "signature": "5qH1mJcXU3D8EsanWG4WcugSzkCEHsrw3viFgG1eRkRq6UhzZLfwhU2eD3vc12HQLDqxSEjmTUVkrHVGZKaGK4HQ",
+      "layer": "er",
+      "url": "https://explorer.solana.com/tx/5qH1mJcXU3D8EsanWG4WcugSzkCEHsrw3viFgG1eRkRq6UhzZLfwhU2eD3vc12HQLDqxSEjmTUVkrHVGZKaGK4HQ?cluster=custom&customUrl=https%3A%2F%2Fdevnet-us.magicblock.app"
+    },
+    "tick-short-4": {
+      "signature": "y3qqYu2iXByouBgmiSuSzDCzKuz4LxzczdgELZGaA5Xuf8R1nYshBDMUuVHWS4Vv7nLF3u2cr9oeYvWMqXiy7vV",
+      "layer": "er",
+      "url": "https://explorer.solana.com/tx/y3qqYu2iXByouBgmiSuSzDCzKuz4LxzczdgELZGaA5Xuf8R1nYshBDMUuVHWS4Vv7nLF3u2cr9oeYvWMqXiy7vV?cluster=custom&customUrl=https%3A%2F%2Fdevnet-us.magicblock.app"
+    },
+    "tick-short-5": {
+      "signature": "3YuB4ByEKcm4wXh61MKBjnrjCV5jWuSQgESpfNqVde241szRBANHSubXVuy5jitW5RMXeGgjV7yeXkjGCKTXqVLm",
+      "layer": "er",
+      "url": "https://explorer.solana.com/tx/3YuB4ByEKcm4wXh61MKBjnrjCV5jWuSQgESpfNqVde241szRBANHSubXVuy5jitW5RMXeGgjV7yeXkjGCKTXqVLm?cluster=custom&customUrl=https%3A%2F%2Fdevnet-us.magicblock.app"
+    },
+    "tick-short-6": {
+      "signature": "64irvXx3prG7rsAAEstsSNL5tA6XCC2tK5kFb8sY5y9ZwyZiy5FJDDLhZu8x2u5b1gz6jwh6YuR7d2YnwT4cNhoc",
+      "layer": "er",
+      "url": "https://explorer.solana.com/tx/64irvXx3prG7rsAAEstsSNL5tA6XCC2tK5kFb8sY5y9ZwyZiy5FJDDLhZu8x2u5b1gz6jwh6YuR7d2YnwT4cNhoc?cluster=custom&customUrl=https%3A%2F%2Fdevnet-us.magicblock.app"
+    },
+    "tick-short-7": {
+      "signature": "2FUd7Br5uYaeRGrd9sQpzeybkgLhzqusBFd18YwKRsWJ5ZEJKdeFZigdwEGxPVD9JYbvYDTrSkDFaLAqZuC4opn2",
+      "layer": "er",
+      "url": "https://explorer.solana.com/tx/2FUd7Br5uYaeRGrd9sQpzeybkgLhzqusBFd18YwKRsWJ5ZEJKdeFZigdwEGxPVD9JYbvYDTrSkDFaLAqZuC4opn2?cluster=custom&customUrl=https%3A%2F%2Fdevnet-us.magicblock.app"
+    },
+    "tick-short-8": {
+      "signature": "3dHpKqfNRKiuya2PaffWYotCRfnFo8JQ7PsviuptY9U9DEvcHFtthucmSBtETJsoBHVSy311eR1FmiaFLPRzaUxL",
+      "layer": "er",
+      "url": "https://explorer.solana.com/tx/3dHpKqfNRKiuya2PaffWYotCRfnFo8JQ7PsviuptY9U9DEvcHFtthucmSBtETJsoBHVSy311eR1FmiaFLPRzaUxL?cluster=custom&customUrl=https%3A%2F%2Fdevnet-us.magicblock.app"
+    },
+    "finish-round-commit-undelegate": {
+      "signature": "eX1QmXyoB8b44BFhTquDKpuvBoExRSF284w1QzcnUke5om6LMkGAsrZjUWUBFBNiSuFGcmfaKnJzzZjCetrvbnK",
+      "layer": "er",
+      "url": "https://explorer.solana.com/tx/eX1QmXyoB8b44BFhTquDKpuvBoExRSF284w1QzcnUke5om6LMkGAsrZjUWUBFBNiSuFGcmfaKnJzzZjCetrvbnK?cluster=custom&customUrl=https%3A%2F%2Fdevnet-us.magicblock.app"
+    }
+  },
+  "player": "J8UWcBxZZdWGCGGCH8fsppdGaAwV6iBocCg3VzDCQtQf",
+  "gamePda": "Fkjp21PMgdypQncGEZzFAA8kd8gYJi3q9yE5FQwmS68j",
+  "erEndpoint": "https://devnet-us.magicblock.app",
+  "afterStart": {
+    "balance": 10000,
+    "bestPnl": 0,
+    "trades": 0,
+    "wins": 0,
+    "position": 0,
+    "entryPrice": 0,
+    "price": 15000,
+    "tick": 0,
+    "roundActive": true
+  },
+  "afterLong": {
+    "balance": 10000,
+    "bestPnl": 0,
+    "trades": 0,
+    "wins": 0,
+    "position": 1,
+    "entryPrice": 14952,
+    "price": 14952,
+    "tick": 1,
+    "roundActive": true
+  },
+  "afterCloseLong": {
+    "balance": 9878,
+    "bestPnl": 0,
+    "trades": 1,
+    "wins": 0,
+    "position": 0,
+    "entryPrice": 0,
+    "price": 14585,
+    "tick": 10,
+    "roundActive": true
+  },
+  "afterShort": {
+    "balance": 9878,
+    "bestPnl": 0,
+    "trades": 1,
+    "wins": 0,
+    "position": -1,
+    "entryPrice": 14592,
+    "price": 14592,
+    "tick": 11,
+    "roundActive": true
+  },
+  "tickSignatures": [
+    "2AXhyxDVJtmdXwH1up2Uq6hqkZFCmsxtSjEAEywLrhQkEtohXQRUHYtFUrMYfb5mRFzAv9Kdb7m6MEAEErEwV9Uf",
+    "2sqtbHMaqiekrbk6etZkDZRkJv141HKekhKt3oZVBsg42eYZNkHWtQCH6tZg1Gc8tzVw5C7oJQSKm5aYhcLCwYT6",
+    "5RRv3A4EzhiX9xppYbBz16Dwb4pmURVMF3Audo33vFQrU5KCSznnJeVfsy6PY6SQSHTnzzxhe1h2oKG5wogfXKGm",
+    "2kKicPeS2J8azRfcdNusKvRzh6mMxQA9gda7cYTGEawrdRbQh4e9QqmfGu8t1g9Y5SiXvNnFgaCp6aiQKvRLd7cs",
+    "4tGfET6Wz2QxNBnNqLHKq7ZgVyyr63X1oZ96C5D666P8CJ8rj2LmKCM25cSMrwZ4uKMkwHqXbYJ37xpTXL81PocB",
+    "5DmZBqZYsNpRaSQaN8FZmMVTyhwMZZ768hiaxkoQ4isz3AQnKziiZvKNm2J2J2YBGR9nmmM5M1ETxeEdgzW16oJG",
+    "5ug8CSAXJy9JgFp9G2YU2a7gRC1qdFfXQfhiBnEsTKgzJUE4U5mXBjAKi1oMCqtCi4sQjzWN9vPo7abrucdw2J98",
+    "3Eiq7ATGqpcdcBit8Srbm92Dpe8FDka33GMF8ys4Dq32p4VQmi3PVL9QTTpu2bFrqpjJN2zj7ZN3opGo3n1n9MDx",
+    "5kCYY4RsS5CZstHp6VrRRGSRVk3yaJVuGF9UJz6YKuWp1rMeVtdqfpx1dRy8tKF5UqUJs8qiu5kdSH14dCTXWTE8",
+    "4qk9T3cLdv7VhqJwj1EERHPftkELpUsVwmtUiDXvMLpGxWoiu5Jp4n6iykfoX16qimiz9YgMwF8KJZaA9rtA3GJS",
+    "5qH1mJcXU3D8EsanWG4WcugSzkCEHsrw3viFgG1eRkRq6UhzZLfwhU2eD3vc12HQLDqxSEjmTUVkrHVGZKaGK4HQ",
+    "y3qqYu2iXByouBgmiSuSzDCzKuz4LxzczdgELZGaA5Xuf8R1nYshBDMUuVHWS4Vv7nLF3u2cr9oeYvWMqXiy7vV",
+    "3YuB4ByEKcm4wXh61MKBjnrjCV5jWuSQgESpfNqVde241szRBANHSubXVuy5jitW5RMXeGgjV7yeXkjGCKTXqVLm",
+    "64irvXx3prG7rsAAEstsSNL5tA6XCC2tK5kFb8sY5y9ZwyZiy5FJDDLhZu8x2u5b1gz6jwh6YuR7d2YnwT4cNhoc",
+    "2FUd7Br5uYaeRGrd9sQpzeybkgLhzqusBFd18YwKRsWJ5ZEJKdeFZigdwEGxPVD9JYbvYDTrSkDFaLAqZuC4opn2",
+    "3dHpKqfNRKiuya2PaffWYotCRfnFo8JQ7PsviuptY9U9DEvcHFtthucmSBtETJsoBHVSy311eR1FmiaFLPRzaUxL"
+  ],
+  "erStateBeforeFinish": {
+    "balance": 9878,
+    "bestPnl": 0,
+    "trades": 1,
+    "wins": 0,
+    "position": -1,
+    "entryPrice": 14592,
+    "price": 14545,
+    "tick": 19,
+    "roundActive": true
+  },
+  "baseStateAfterFinish": {
+    "balance": 9894,
+    "bestPnl": 0,
+    "trades": 2,
+    "wins": 1,
+    "position": 0,
+    "entryPrice": 0,
+    "price": 14545,
+    "tick": 19,
+    "roundActive": false
+  },
+  "success": true
+}
