@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Candle Blitz — 60s paper-trading battle on a MagicBlock Ephemeral Rollup</title>
+  <meta name="description" content="Candle Blitz: Play the Market. A 60-second paper-trading game on Solana devnet — your trader account is delegated to a MagicBlock Ephemeral Rollup, every market tick and trade is a gasless ER transaction, and your final PnL is committed back to Solana." />
+  <script type="module" crossorigin src="./assets/index-D-gGjXKF.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-BRB_gFxG.css">
+</head>
+<body>
+  <main class="wrap">
+    <header>
+      <h1>🕯️ Candle Blitz</h1>
+      <p class="sub"><strong>Play the Market:</strong> a 60-second paper-trading battle on a <strong>MagicBlock Ephemeral Rollup</strong> (Solana devnet).<br/>
+      Go <b class="green">LONG</b> or <b class="red">SHORT</b> against a live on-chain market — every tick and every trade is a gasless ER transaction, then your final PnL is committed back to Solana.</p>
+      <p class="badge">Solana Blitz v11 · Play the Market (Entertainment Finance) · devnet only · paper credits · $0 real money</p>
+    </header>
+
+    <section class="card instant">
+      <h2>▶ Instant play — no wallet, 60 seconds</h2>
+      <p class="small dim">Same rules as the on-chain game, simulated locally so you can play in under 10 seconds: 10,000 paper credits, one market, LONG/SHORT/CLOSE. <b>Battle-royale cut line:</b> survive each checkpoint (45s → 9,800 · 30s → 9,900 · 15s → 10,000) or you are eliminated. Survivors split the <b>1,000-credit paper pot</b>. Rival traders on the leaderboard are simulated in instant mode.</p>
+      <div class="scoreboard">
+        <div><span class="label">PRICE</span><span class="big" id="i-price">$150.00</span></div>
+        <div><span class="label">EQUITY</span><span class="big" id="i-equity">10,000</span></div>
+        <div><span class="label">POSITION</span><span class="big" id="i-position">FLAT</span></div>
+        <div><span class="label">TIME / CUT</span><span class="big" id="i-time">60.0s</span></div>
+      </div>
+      <canvas id="i-chart" width="680" height="150"></canvas>
+      <div class="row trade-row">
+        <button id="i-long" class="long" disabled>▲ LONG</button>
+        <button id="i-close" class="close" disabled>✕ CLOSE</button>
+        <button id="i-short" class="short" disabled>▼ SHORT</button>
+      </div>
+      <div class="row"><button id="i-start">▶ Start instant round</button></div>
+      <p id="i-status" class="status">Press start — the market opens at $150.00 and ticks every 0.6s.</p>
+      <div id="i-pack"></div>
+      <h3>🏆 Leaderboard (live)</h3>
+      <ol id="i-board" class="board"><li class="dim">Start a round to see the field.</li></ol>
+      <p class="small dim">Like it? Play the real thing below: the same loop with every tick and trade as a gasless MagicBlock ER transaction, PnL committed to Solana devnet.</p>
+    </section>
+
+    <section class="card" id="wallet-card">
+      <h2>1 · Wallet</h2>
+      <p id="wallet-line">No wallet yet. Demo mode creates a throwaway devnet keypair in your browser (funded free from the faucet). Nothing real is ever touched. Demo wallet is recommended: market ticks are signed automatically, which a browser wallet would ask you to approve every half second.</p>
+      <div class="row">
+        <button id="btn-demo-wallet">🎲 Create demo wallet + fund (devnet faucet)</button>
+        <button id="btn-phantom" class="ghost">Connect Phantom / Solflare</button>
+      </div>
+      <p class="mono small" id="wallet-addr"></p>
+      <p class="mono small" id="wallet-balance"></p>
+    </section>
+
+    <section class="card">
+      <h2>2 · The Market — 60 seconds, 10,000 paper credits</h2>
+      <div class="scoreboard">
+        <div><span class="label">PRICE</span><span class="big" id="price">$150.00</span></div>
+        <div><span class="label">BALANCE</span><span class="big" id="balance">10,000</span></div>
+        <div><span class="label">POSITION</span><span class="big" id="position">FLAT</span></div>
+        <div><span class="label">TIME LEFT</span><span class="big" id="time-left">60.0s</span></div>
+      </div>
+      <canvas id="chart" width="680" height="180"></canvas>
+      <div class="scoreboard sub-board">
+        <div><span class="label">UNREALIZED PnL</span><span class="big small-big" id="upnl">0</span></div>
+        <div><span class="label">TRADES / WINS</span><span class="big small-big" id="trades">0 / 0</span></div>
+        <div><span class="label">TICK</span><span class="big small-big" id="tick">0</span></div>
+        <div><span class="label">BEST PnL (on-chain)</span><span class="big small-big" id="best">—</span></div>
+      </div>
+      <div class="progress"><div id="time-bar"></div></div>
+      <div class="row">
+        <button id="btn-init" disabled>Initialize trader (base)</button>
+        <button id="btn-delegate" disabled>Delegate to ER</button>
+        <button id="btn-start" disabled>▶ Start round</button>
+        <button id="btn-finish" disabled>🏁 Finish &amp; commit PnL to Solana</button>
+      </div>
+      <div class="row trade-row">
+        <button id="btn-long" class="long" disabled>▲ LONG</button>
+        <button id="btn-close" class="close" disabled>✕ CLOSE</button>
+        <button id="btn-short" class="short" disabled>▼ SHORT</button>
+      </div>
+      <p class="small dim" id="cut-line">Cut line: survive 9,800 @45s · 9,900 @30s · 10,000 @15s — survivors split the 1,000-credit paper pot.</p>
+      <div id="pack"></div>
+      <p id="round-status" class="status">Press “Initialize trader”, then “Delegate to ER”, then “Start round”. Each position is a fixed 5,000-credit paper notional; PnL = side × 5,000 × (exit − entry) / entry, settled on-chain.</p>
+    </section>
+
+    <section class="card">
+      <h2>3 · Ephemeral Rollup status</h2>
+      <dl class="kv">
+        <div><dt>Program</dt><dd class="mono" id="kv-program">—</dd></div>
+        <div><dt>Trader PDA</dt><dd class="mono" id="kv-pda">—</dd></div>
+        <div><dt>Delegated</dt><dd id="kv-delegated">—</dd></div>
+        <div><dt>ER endpoint</dt><dd class="mono" id="kv-er">—</dd></div>
+        <div><dt>ER region</dt><dd id="kv-region">devnet-us (pinned validator)</dd></div>
+      </dl>
+    </section>
+
+    <section class="card">
+      <h2>4 · Proof — transactions</h2>
+      <ul id="tx-log" class="txlog">
+        <li class="dim">No transactions yet. Every step below links to Solana Explorer. (Market ticks are ER transactions too — they are counted, not listed, to keep this log readable.)</li>
+      </ul>
+    </section>
+
+    <footer>
+      <p class="small dim">How it works: <b>initialize</b> creates your trader PDA on Solana devnet → <b>delegate</b> locks it in the MagicBlock Delegation Program and clones it into the devnet-us Ephemeral Rollup → the <b>market ticks</b> on the ER (~10&nbsp;ms blocks, gasless; each tick moves the simulated price by a pseudo-random −0.80%…+0.80% mixed from the ER slot) → <b>LONG / SHORT / CLOSE</b> are ER transactions settled by the program → <b>finish</b> auto-closes, records your best PnL, commits back to devnet and undelegates. Paper credits only — no real assets, no mainnet.</p>
+      <p class="small"><a id="repo-link" href="https://github.com/sadiomonro-boop/candle-blitz" target="_blank" rel="noopener">GitHub repo</a> · Built for Solana Blitz v11 (MagicBlock) by sadiocrypto</p>
+    </footer>
+  </main>
+</body>
+</html>
